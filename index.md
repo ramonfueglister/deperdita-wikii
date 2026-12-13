@@ -27,6 +27,7 @@ Diese Seiten beschreiben Ideen für längere Kampagnen. Welche davon ins Spiel k
 - [Ein Land über Generationen spielen](spielidee.md) – was bei einem Herrscherwechsel bleibt
 - [Ereignisse und Entscheidungen](ereignisse.md) – warum eine Krise entsteht und wie man eingreifen kann
 - [Event Manager](event-manager.md) – wie das Spiel einen laufenden Konflikt über einen Herrscherwechsel hinweg erkennt
+- [Technische Bestandsaufnahme](event-audit.md) – Erbfolge, Krieg, Versorgung und die nächsten Prüfschritte
 - [Briefe, Urkunden und Gegenstände](archiv.md) – vom Brief im Spiel zum historischen Original
 - [Historische Quellen für das Spiel](originale.md) – konkrete Dokumente und Objekte aus Archiven und Museen
 - [Forschung](forschung.md) – acht Arbeiten über Geschichte, Erzählung und Entscheidungsfreiheit

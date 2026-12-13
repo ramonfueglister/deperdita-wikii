@@ -29,3 +29,5 @@ Das Spiel lief zuerst in Flutter mit einer Webkarte. Am 23. November 2026 wurde 
 6. 3D-Köpfe
 
 Auf Android zeichnet Godot vorerst mit OpenGL ES 3, weil der Emulator das Bild der Vulkan-Variante nicht zeigen kann.
+
+[Technische Bestandsaufnahme zum Event Manager](event-audit.md) · Entwurf und Prüffälle

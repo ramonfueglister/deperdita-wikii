@@ -63,3 +63,5 @@ Das [Dekret Haec sancta](https://sl.wikisource.org/wiki/Sacrosancta) passt, wenn
 - **Quellenqualität.** Anhand historisch geprüfter Beispiele bewerten, wie oft das System Anlass und Perspektive trifft und wann es besser keine Quelle zeigt. Eine einfache Schlagwortsuche dient als Vergleich für die aufwendigere Ähnlichkeitssuche.
 
 [Wissenschaftliche Grundlagen und Grenzen](forschung.md) · [Historische Originalquellen](originale.md)
+
+[Technische Bestandsaufnahme zum Event Manager](event-audit.md) · Entwurf und Prüffälle
