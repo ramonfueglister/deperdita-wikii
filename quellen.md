@@ -32,3 +32,7 @@
 | Spielmechanik als Vorbild | Europa Universalis V (Marktzugang, Preise), Victoria 3 (Preisgrenzen, Handel) |
 
 Was keine Quelle hat, ist als **Annahme** gekennzeichnet: zum Beispiel Grundpreise und Gewichte der Waren, die Grundnahrung je Markt, der Marktzugang nach Kilometern die Mühlen zum Start und die Kulturen und Religionen der Städte.
+
+## Weitere Recherche
+
+[Historische Dokumente und Gegenstände](originale.md) sind Kandidaten für spätere Spielinhalte. Die [Forschung zu Ereignissen und Entscheidungen](forschung.md) erläutert die Ideen hinter dem Entwurf.
