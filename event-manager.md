@@ -65,3 +65,5 @@ Das [Dekret Haec sancta](https://sl.wikisource.org/wiki/Sacrosancta) passt, wenn
 [Wissenschaftliche Grundlagen und Grenzen](forschung.md) · [Historische Originalquellen](originale.md)
 
 [Technische Bestandsaufnahme zum Event Manager](event-audit.md) · Entwurf und Prüffälle
+
+[Phase 3.1 · Historische Muster und Prüffälle](muster.md) · [Papers und historische Beispiele](forschung.md#historische-muster)
