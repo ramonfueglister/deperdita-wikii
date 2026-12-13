@@ -20,3 +20,11 @@ Welche Entscheidungen die Spieler tatsächlich beeinflussen können und welche s
 [Cardona-Rivera und Kollegen, Foreseeing Meaningful Choices (2014)](https://cdn.aaai.org/ojs/12716/12716-52-16233-1-2-20201228.pdf) untersuchten 88 Personen in einem interaktiven Textabenteuer. Erkennbar unterschiedliche Folgesituationen stärkten das Gefühl, den Verlauf beeinflussen zu können. Ob sich das auf ein Strategiespiel überträgt, wäre zu testen.
 
 Ein möglicher Versuch zum [Heimfall eines Lehens](ereignisse.md) verwendet zwei Fassungen derselben Entscheidung. Eine nennt nur die Handlungen, die andere zeigt zusätzlich, wer anschliessend die Einkünfte erhält und welche Ansprüche bestehen bleiben. Vor der Wahl fragen wir nach den erwarteten Folgen. Nach dem nächsten Laden prüfen wir, ob die Spieler den Streit noch erklären können. Davon getrennt vergleichen wir zwei Spielstände, die sich allein in dieser Entscheidung unterscheiden. So erkennen wir, ob die Erklärung unklar war oder ob beide Wege tatsächlich zum gleichen Ergebnis führten.
+
+## Kann das Spiel solche Zusammenhänge laufend erkennen?
+
+[Stories from the Bottom Up (FDG 2025)](https://eprints.soton.ac.uk/502632/2/3723498.3723809.pdf) untersucht, wie Regeln während einer Simulation Ereignisse zu grösseren Mustern verbinden können. Die Tests variieren unter anderem die Zahl der Akteure und die Kartengrösse. Das stützt das Verfahren. Wie gut es für die Welt von Deperdita auf einem Handy skaliert, bleibt zu messen.
+
+[Narrative Gold Digging (FDG 2026)](https://www.lablablab.net/?p=778) untersuchte mit 24 Teilnehmenden sechs ausgewählte Geschichten. Die Studie fand keinen eindeutigen Vorteil der untersuchten Auswahl nach Überraschung und dramatischer Situation. Ob Spieler eine Meldung nützlich finden, müssen wir daher an konkreten Entscheidungen prüfen.
+
+[Zum technischen Entwurf des Event Managers](event-manager.md)

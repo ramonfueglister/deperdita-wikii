@@ -36,4 +36,4 @@ Eine Entscheidung, die das Land selbst treffen kann, sollte direkt beim betroffe
 - Erreichen zwei Länder eine Einigung, kann ein späterer Bericht darüber den vereinbarten Besitzwechsel nicht nochmals auslösen.
 - Ein wohlversorgtes Land darf eine lange ruhige Zeit erleben. Für Abwechslung sorgen passende Texte, ohne die Versorgung künstlich zu verschlechtern.
 
-[Zur Forschung](forschung.md) · [Wie ein Brief im Spiel aussehen könnte](archiv.md)
+[Architektur des Event Managers](event-manager.md) · [Zur Forschung](forschung.md) · [Wie ein Brief im Spiel aussehen könnte](archiv.md)
