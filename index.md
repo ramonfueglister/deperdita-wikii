@@ -20,6 +20,10 @@ Das Spiel ist in Entwicklung. Die folgenden Seiten beschreiben den bisherigen St
 
 Stand der bisherigen Spielbeschreibung vom 23. November 2026.
 
+## Entwicklungsstand vom 14. Dezember 2026
+
+- [Heraldik und Wappenbuch](heraldik.md) – Wappenrechte, historische Abdeckung und nächste Prüfungen
+
 ## Entwürfe vom 13. Dezember 2026
 
 Diese Seiten beschreiben Ideen für längere Kampagnen. Welche davon ins Spiel kommen, ist noch offen.
